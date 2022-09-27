@@ -140,11 +140,11 @@ Server listening on port 5050
 
 After all those steps, congrats you are officially finish up your environment on the server.
 
-## Setting Up [Ngrok](https://ngrok.com)
+## Setup [Ngrok](https://ngrok.com)
 
 ### 1) Create an account
 - https://dashboard.ngrok.com/login
-- You can just login using OAuth to make things go faster.
+- You can just log in using OAuth to make things go faster.
 
 ### 2) Install Ngrok
 - In their dashboard, there should be a download button.
