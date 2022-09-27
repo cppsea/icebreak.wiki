@@ -3,7 +3,7 @@ I tried my best to go step by step, so if there is any confusion in any of the s
 
 ## Text Editor
 - We will primarily be using [Visual Studio Code](https://code.visualstudio.com/) as our editor of choice, but feel free to use your own if you wish.
-- There are alternates such as Sublime, Vim, Emacs, Nano, Atom, Notpad++, etc.
+- There are alternatives such as Sublime, Vim, Emacs, Nano, Atom, Notpad++, etc.
 - Choosing a text editor doesn't matter since the server and the client will be run through the terminal.
 
 ## Install [Git](https://git-scm.com/download/win)
