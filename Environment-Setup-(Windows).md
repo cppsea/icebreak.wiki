@@ -142,8 +142,36 @@ added 1 package, and audited 2 packages in 595ms
 ### 1) Get `.env` Secrets
 - The `.env` is shared among developers. If you didn't receive it please contact the Tech Lead.
 - Please don't share the `.env` with anyone, even if you know they are part of the team. Ask them to reach out to the Tech Lead directly.
+- Run `code .`, this will open Visual Studio Code directly where icebreak 's root directory is.
+- In Visual Studio Code, navigate into `packages/server`, and paste the `.env` there.
 
-- Run `cd ~/Docuents/icebreak`, which will path into the project directly.
+<img src="https://user-images.githubusercontent.com/30312964/192468760-56e964b9-ab21-4fae-83f7-c422bdf90640.png" width="500" alt="git wizard">
+
+### 2) Run the server
+- At icebreak's root directory, run `yarn server:start`
+```
+deric@DESKTOP-H6SPIQK MINGW64 ~/Documents/icebreak (main)
+$ yarn server:start
+yarn run v1.22.19
+$ yarn workspace server start
+$ nodemon index.js
+[nodemon] 2.0.19
+[nodemon] to restart at any time, enter `rs`
+[nodemon] watching path(s): *.*
+[nodemon] watching extensions: js,mjs,json
+[nodemon] starting `node index.js`
+Server listening on port 5050
+
+```
+
+### 2) Allow through Firewall
+- When you first run the command it will prompt you with a firewall.
+- Check both and press `Allow Access`.
+<img src="https://user-images.githubusercontent.com/30312964/192469271-5fb9bef5-9245-4a19-a2a3-1df3d8fa7cde.png" width="500" alt="git wizard">
+
+### 3) Check if server is running
+- Head to [http//:localhost:5050](http://localhost:5050) in your browser.
+<img src="https://user-images.githubusercontent.com/30312964/192470272-e9c7d6d4-470f-4997-a2ba-09367eeced8d.png" width="500" alt="git wizard">
 
 # Frontend
 - Keep in mind that we're not using React Native Expo; instead, we will use the CLI.
