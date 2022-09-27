@@ -59,10 +59,37 @@ $ which choco
 /c/ProgramData/chocolatey/bin/choco
 ```
 
-## Install Node.js
-- 16.17.1 LTS
+## Install Node.js & Java Developer Kit (JDK) 11
 
-Clone the repo:
+### 1) Open `Git Bash` as Administrator
+- Run `choco install -y nodejs-lts openjdk11`
+- Should look like the below, once the installation is complete.
+<img src="https://user-images.githubusercontent.com/30312964/192458137-f5188618-9bff-44cd-82b0-778de6332d0f.png" width="500" alt="git wizard">
+
+### 2) Check if Node.js & Node Package Manager (NPM) is installed
+- Close `Git Bash` and reopen Git Bash as Administrator
+- Run `node -v` and `npm -v` it should return the following path:
+```
+deric@DESKTOP-H6SPIQK MINGW64 ~
+$ node -v
+v16.17.1
+
+deric@DESKTOP-H6SPIQK MINGW64 ~
+$ npm -v
+8.15.0
+```
+
+### 3) Check if JDK11 is installed
+- Run `java --version` it should return the following path:
+```
+deric@DESKTOP-H6SPIQK MINGW64 ~
+$ java --version
+openjdk 11.0.16.1 2022-08-12
+OpenJDK Runtime Environment Temurin-11.0.16.1+1 (build 11.0.16.1+1)
+OpenJDK 64-Bit Server VM Temurin-11.0.16.1+1 (build 11.0.16.1+1, mixed mode)
+```
+
+## Clone Monorepo
 ```
 git clone https://github.com/cppsea/icebreak
 ```
