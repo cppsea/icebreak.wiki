@@ -141,6 +141,7 @@ Server listening on port 5050
 After all those steps, congrats you are officially finish up your environment on the server.
 
 ## Setup [Ngrok](https://ngrok.com)
+This program will allow us to port forward a local network onto a temporary public URL. This is required since Expo can't access our local network.
 
 ### 1) Create an account
 - https://dashboard.ngrok.com/login
