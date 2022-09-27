@@ -90,6 +90,9 @@ OpenJDK 64-Bit Server VM Temurin-11.0.16.1+1 (build 11.0.16.1+1, mixed mode)
 ```
 
 ## Clone Monorepo
+- I highly recommend you place the monorepo on your documents or a child directory of Documents so it's easy to find.
+- Open `Git Bash` as Administrator, if it isn't open already.
+- Run `cd ~/Documents` with the following line below right after.
 ```
 git clone https://github.com/cppsea/icebreak
 ```
