@@ -139,3 +139,23 @@ Server listening on port 5050
 <img src="https://user-images.githubusercontent.com/30312964/192470945-3abfabd1-cd68-4e9f-8141-17f8c166b2b9.png" alt="git wizard">
 
 After all those steps, congrats you are officially finish up your environment on the server.
+
+## Setting Up [Ngrok](https://ngrok.com)
+
+### 1) Create an account
+- https://dashboard.ngrok.com/login
+- You can just login using OAuth to make things go faster.
+
+### 2) Install Ngrok
+- In their dashboard, there should be a download button.
+
+### 3) Connect your account
+- Copy the command into `Git Bash` and run it.
+- The command should look something like this:
+```
+ngrok config add-authtoken <this-is-not-a-real-code>
+```
+
+### 4) Fire it up
+- Make sure your backend server is running.
+- Run `ngrok http 5050`
