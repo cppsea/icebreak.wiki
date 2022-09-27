@@ -138,8 +138,6 @@ Server listening on port 5050
 - You should be able to see some data which was grabbed from the database.
 <img src="https://user-images.githubusercontent.com/30312964/192470945-3abfabd1-cd68-4e9f-8141-17f8c166b2b9.png" alt="git wizard">
 
-After all those steps, congrats you are officially finish up your environment on the server.
-
 ## Setup [Ngrok](https://ngrok.com)
 This program will allow us to port forward a local network onto a temporary public URL. This is required since Expo can't access our local network.
 
@@ -160,3 +158,5 @@ ngrok config add-authtoken <this-is-not-a-real-code>
 ### 4) Fire it up
 - Make sure your backend server is running.
 - Run `ngrok http 5050`
+
+After all those steps, congrats, you are officially finished up your environment on the server.
