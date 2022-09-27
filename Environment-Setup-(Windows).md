@@ -1,4 +1,5 @@
 # Getting Started
+I tried my best to go step by step, so if there is any confusion in any of the steps feel free to reach out. The environment setup should take around an hour and a half; assuming you don't run into any errors or issues. If you do run into any errors and don't know how to resolve don't be hesitant to reach out to the Tech Lead or ask your team for help.
 
 ## Text Editor
 - We will primarily be using [Visual Studio Code](https://code.visualstudio.com/) as our editor of choice, but feel free to use your own if you wish.
@@ -89,13 +90,60 @@ OpenJDK Runtime Environment Temurin-11.0.16.1+1 (build 11.0.16.1+1)
 OpenJDK 64-Bit Server VM Temurin-11.0.16.1+1 (build 11.0.16.1+1, mixed mode)
 ```
 
-## Clone Monorepo
+## Setup Monorepo
+### 1) Clone Repository
 - I highly recommend you place the monorepo on your documents or a child directory of Documents so it's easy to find.
 - Open `Git Bash` as Administrator, if it isn't open already.
 - Run `cd ~/Documents` with the following line below right after.
 ```
 git clone https://github.com/cppsea/icebreak
 ```
+- After successfully running the commands above, your `Git Bash` output should look like this:
+- There should be a new folder called `icebreak`.
+```
+deric@DESKTOP-H6SPIQK MINGW64 ~
+$ cd ~/Documents
+
+deric@DESKTOP-H6SPIQK MINGW64 ~/Documents
+$ git clone https://github.com/cppsea/icebreak
+Cloning into 'icebreak'...
+remote: Enumerating objects: 310, done.
+remote: Counting objects: 100% (310/310), done.
+remote: Compressing objects: 100% (205/205), done.
+remote: Total 310 (delta 88), reused 294 (delta 72), pack-reused 0
+Receiving objects: 100% (310/310), 384.50 KiB | 2.93 MiB/s, done.
+Resolving deltas: 100% (88/88), done.
+
+deric@DESKTOP-H6SPIQK MINGW64 ~/Documents
+$ cd icebreak/
+
+deric@DESKTOP-H6SPIQK MINGW64 ~/Documents/icebreak (main)
+$
+```
+
+### 2) Install Yarn
+- Since our repo uses Yarn Workspaces, we must use yarn as our package manager.
+- Don't use npm for this project or it will cause problems with our `.lock` files.
+- Run `npm install --global yarn`
+
+```
+deric@DESKTOP-H6SPIQK MINGW64 ~/Documents/icebreak (main)
+$ npm install --global yarn
+
+added 1 package, and audited 2 packages in 595ms
+```
+
+### 3) Install Package Dependencies
+- Run `yarn`, this will install all required dependencies needed for both client and backend node_modules.
+- If you run `ls` on the icebreak's directory, it should have a directory called `node_modules`.
+
+## Setting up the Server
+
+### 1) Get `.env` Secrets
+- The `.env` is shared among developers. If you didn't receive it please contact the Tech Lead.
+- Please don't share the `.env` with anyone, even if you know they are part of the team. Ask them to reach out to the Tech Lead directly.
+
+- Run `cd ~/Docuents/icebreak`, which will path into the project directly.
 
 # Frontend
 - Keep in mind that we're not using React Native Expo; instead, we will use the CLI.
