@@ -1,5 +1,5 @@
 # Getting Started
-I tried my best to go step by step, so if there is any confusion in any of the steps feel free to reach out. The environment setup should take around an hour and a half; assuming you don't run into any errors or issues. If you do run into any errors and don't know how to resolve don't be hesitant to reach out to the Tech Lead or ask your team for help.
+I tried my best to go step by step, so if there is any confusion in any of the steps feel free to reach out. The environment setup should take around 2 hours; assuming you don't run into any errors or issues. If you do run into any errors and don't know how to resolve don't be hesitant to reach out to the Tech Lead or ask your team for help.
 
 ## Text Editor
 - We will primarily be using [Visual Studio Code](https://code.visualstudio.com/) as our editor of choice, but feel free to use your own if you wish.
@@ -137,7 +137,7 @@ added 1 package, and audited 2 packages in 595ms
 - Run `yarn`, this will install all required dependencies needed for both client and backend node_modules.
 - If you run `ls` on the icebreak's directory, it should have a directory called `node_modules`.
 
-## Setting up the Server
+# Setting up the Server
 
 ### 1) Get `.env` Secrets
 - The `.env` is shared among developers. If you didn't receive it please contact the Tech Lead.
@@ -178,11 +178,42 @@ Server listening on port 5050
 - You should be able to see some data which was grabbed from the database.
 <img src="https://user-images.githubusercontent.com/30312964/192470945-3abfabd1-cd68-4e9f-8141-17f8c166b2b9.png" width="500" alt="git wizard">
 
-After all those steps, you are officially setup for the server.
+After all those steps, you are officially set up for the server.
+
+# Setting up the Client
+
+## Install [Android Studio](https://developer.android.com/studio/)
+### 1) While on Android Studio installation wizard, make sure the boxes next to all of the following items are checked:
+  - Android SDK
+  - Android SDK Platform
+  - Android Virtual Device
+
+<img src="https://user-images.githubusercontent.com/30312964/192472269-27ac5664-b5ef-4a1c-acf2-216e63467d63.png" width="500" alt="git wizard">
+
+Then, click "Next" to install all of these components.  
+Once setup has finalized and you're presented with the Welcome screen, proceed to the next step.
+
+- Install Type; Choose Standard
+<img src="https://user-images.githubusercontent.com/30312964/192473193-3357af43-7a36-4b12-a594-63d98342afba.png" width="500" alt="git wizard">
+
+- Accept All License Agreement
+<img src="https://user-images.githubusercontent.com/30312964/192473609-e5cd7ecb-d38e-4054-a55c-b0c9395f6060.png" width="500" alt="git wizard">
+
+- Installation is complete, once you reach the Welcome UI
+<img src="https://user-images.githubusercontent.com/30312964/192475975-8881af9f-063e-4a50-a0cd-0a6150cdcab0.png" width="500" alt="git wizard">
+
+### 2) Install the Android SDK
+- Press `More Actions` -> `SDK Manager`, you should see the prompt below.
+- Under the SDK Platforms, check `Android 12.0 (S)`, if it's not installed.
+
+![image](https://user-images.githubusercontent.com/30312964/192476956-3d4b9d64-6350-497b-96dd-54441750dd84.png)
+
+- Go to `SDK Tools` Tab, in the right corner check `Show Package Details`
+- Check `31.0.0`, if it's not installed.
+
+![image](https://user-images.githubusercontent.com/30312964/192477587-da731ce4-1fd3-47fe-9705-80a24cd28f48.png)
+
+- Press `OK` and the installation will begin.
 
 
-# Frontend
-- Keep in mind that we're not using React Native Expo; instead, we will use the CLI.
 
-
-# Backend
