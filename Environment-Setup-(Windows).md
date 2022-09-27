@@ -173,6 +173,14 @@ Server listening on port 5050
 - Head to [http//:localhost:5050](http://localhost:5050) in your browser.
 <img src="https://user-images.githubusercontent.com/30312964/192470272-e9c7d6d4-470f-4997-a2ba-09367eeced8d.png" width="500" alt="git wizard">
 
+### 4) Check if Database is connected
+- Head to [http//:localhost:5050/api/users](http://localhost:5050/api/users) in your browser.
+- You should be able to see some data which was grabbed from the database.
+<img src="https://user-images.githubusercontent.com/30312964/192470945-3abfabd1-cd68-4e9f-8141-17f8c166b2b9.png" width="500" alt="git wizard">
+
+After all those steps, you are officially setup for the server.
+
+
 # Frontend
 - Keep in mind that we're not using React Native Expo; instead, we will use the CLI.
 
