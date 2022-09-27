@@ -238,3 +238,7 @@ The default location for this folder is:
 ```
 
 ![image](https://user-images.githubusercontent.com/30312964/192480735-b4974494-8252-4819-8b29-2bea28c43325.png)
+
+## Install Android Virtual Device (AVD)
+
+
