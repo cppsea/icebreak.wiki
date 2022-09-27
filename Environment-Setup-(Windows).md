@@ -1,10 +1,10 @@
 # Getting Started
-I tried my best to go step by step, so if there is any confusion in any of the steps feel free to reach out. The environment setup should take around 2 hours; assuming you don't run into any errors or issues. If you do run into any errors and don't know how to resolve don't be hesitant to reach out to the Tech Lead or ask your team for help.
+I tried my best to go step by step, so if there is any confusion in any of the steps, feel free to reach out. The environment setup should take around an hour; assuming you don't run into any errors or issues. If you run into any errors and don't know how to resolve don't be hesitant to reach out to the Tech Lead or ask your team for help.
 
 ## Text Editor
 - We will primarily be using [Visual Studio Code](https://code.visualstudio.com/) as our editor of choice, but feel free to use your own if you wish.
-- There are alternates such as Sublime, Vim, Emacs, Nano, Atom, Notpad++ and etc.
-- Choosing a text editor doesn't matter, since the server and the client will be run through the terminal.
+- There are alternates such as Sublime, Vim, Emacs, Nano, Atom, Notpad++, etc.
+- Choosing a text editor doesn't matter since the server and the client will be run through the terminal.
 
 ## Install [Git](https://git-scm.com/download/win)
 
