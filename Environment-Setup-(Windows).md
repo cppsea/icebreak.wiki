@@ -180,6 +180,7 @@ After all those steps, congrats, you are officially finished up your environment
 ### 3) Download Expo on your phone
 - Go to your phone's AppStore or Play Store
 - Search up Expo
+- Login
 
 Should look like something like:
 ![image](https://user-images.githubusercontent.com/30312964/193938117-4743e003-1fde-4ee0-8d38-fa42bbda53b3.png)
@@ -200,12 +201,16 @@ Should look like something like:
 
 ### 3) Allow Execution Policy
 - Open `Windows PowerShell` as Administrator 
-- Run `Set-ExecutionPolicy unrestricted`
+- Run `Set-ExecutionPolicy unrestricted` as press on `Y`
 
 ![image](https://user-images.githubusercontent.com/30312964/193939821-ef78bbba-ca36-4b26-bc7a-89d07f80dbec.png)
 
 ### 4) Run Expo
-- Open another `Git Bash`
+- Open `Windows PowerShell`
 - Run `yarn app:start`
-- 
+
+![image](https://user-images.githubusercontent.com/30312964/193940164-b5122dfc-71e7-4275-a66f-6807883c9d51.png)
+
+- Scan the QRCode and the app should appear on your phone.
+
 
