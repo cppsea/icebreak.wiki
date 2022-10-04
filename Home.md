@@ -6,5 +6,5 @@ Welcome to the icebreak wiki!
 
 ## Emulator Setup
 
-### Install Expo CLI
+### Install Expo
 https://docs.expo.dev/get-started/installation/
