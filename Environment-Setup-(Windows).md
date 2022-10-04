@@ -195,11 +195,17 @@ Should look like something like:
 - Run `ngrok http 5050`
 - Copy the Port Forward URL
 ![image](https://user-images.githubusercontent.com/30312964/193938607-f23433d9-839e-43ca-862a-f88b6934e79a.png)
-- Open the Icebreak Project; go to `packages/app/utils/constants.js` and paste the generated URL into URL.
+- Open the Icebreak Project; go to `packages/app/utils/constants.js` and paste the generated URL into `URL`.
 ![image](https://user-images.githubusercontent.com/30312964/193938956-3869caba-500b-4d24-b970-f846b715ddef.png)
 
+### 3) Allow Execution Policy
+- Open `Windows PowerShell` as Administrator 
+- Run `Set-ExecutionPolicy unrestricted`
 
-#### 2) Run Expo
-- Open `Git Bash`
+![image](https://user-images.githubusercontent.com/30312964/193939821-ef78bbba-ca36-4b26-bc7a-89d07f80dbec.png)
+
+### 4) Run Expo
+- Open another `Git Bash`
 - Run `yarn app:start`
+- 
 
