@@ -150,7 +150,7 @@ This program will allow us to port forward a local network onto a temporary publ
 - Once Ngrok is downloaded onto your machine, make sure to unzip it.
 
 ### 3) Connect your account
-- Open Ngrok, it should open the Command Line.
+- Open Ngrok, it should open the Command Prompt.
 - The command should look something like this:
 ```
 ngrok config add-authtoken <this-is-not-a-real-code>
@@ -165,3 +165,22 @@ ngrok config add-authtoken <this-is-not-a-real-code>
 ![image](https://user-images.githubusercontent.com/30312964/193936089-a850e5cf-409e-4c09-8db9-8c6bddc55851.png)
 
 After all those steps, congrats, you are officially finished up your environment on the server.
+
+## React Native
+
+### 1) Install Expo
+- Open `Git Bash`
+- Run `npm i -g expo-cli`
+
+### 2) Register an Expo Account
+- Run `npx expo login -u YOUR-USERNAME -p YOUR-PASSWORD`
+
+![image](https://user-images.githubusercontent.com/30312964/193937858-7c979194-ea5e-4df4-8906-b50374b58286.png)
+
+### 3) Download Expo on your phone
+- Go to your phone's AppStore or Play Store
+- Search up Expo
+
+Should look like something like:
+![image](https://user-images.githubusercontent.com/30312964/193938117-4743e003-1fde-4ee0-8d38-fa42bbda53b3.png)
+
