@@ -147,16 +147,21 @@ This program will allow us to port forward a local network onto a temporary publ
 
 ### 2) Install Ngrok
 - In their dashboard, there should be a download button.
+- Once Ngrok is downloaded onto your machine, make sure to unzip it.
 
 ### 3) Connect your account
-- Copy the command into `Git Bash` and run it.
+- Open Ngrok, it should open the Command Line.
 - The command should look something like this:
 ```
 ngrok config add-authtoken <this-is-not-a-real-code>
 ```
 
+![image](https://user-images.githubusercontent.com/30312964/193935886-9db4e389-5669-49c5-9619-1f9cd1ec9ab9.png)
+
 ### 4) Fire it up
 - Make sure your backend server is running.
 - Run `ngrok http 5050`
+
+![image](https://user-images.githubusercontent.com/30312964/193936089-a850e5cf-409e-4c09-8db9-8c6bddc55851.png)
 
 After all those steps, congrats, you are officially finished up your environment on the server.
