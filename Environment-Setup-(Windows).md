@@ -184,3 +184,22 @@ After all those steps, congrats, you are officially finished up your environment
 Should look like something like:
 ![image](https://user-images.githubusercontent.com/30312964/193938117-4743e003-1fde-4ee0-8d38-fa42bbda53b3.png)
 
+## Run the app
+
+### 1) Run the server
+- Open `Git Bash`
+- Run `yarn server:start`
+
+### 2) Run Ngrok
+- Open Ngrok
+- Run `ngrok http 5050`
+- Copy the Port Forward URL
+![image](https://user-images.githubusercontent.com/30312964/193938607-f23433d9-839e-43ca-862a-f88b6934e79a.png)
+- Open the Icebreak Project; go to `packages/app/utils/constants.js` and paste the generated URL into URL.
+![image](https://user-images.githubusercontent.com/30312964/193938956-3869caba-500b-4d24-b970-f846b715ddef.png)
+
+
+#### 2) Run Expo
+- Open `Git Bash`
+- Run `yarn app:start`
+
