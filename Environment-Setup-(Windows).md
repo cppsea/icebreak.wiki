@@ -174,6 +174,7 @@ After all those steps, congrats, you are officially finished up your environment
 
 ### 2) Register an Expo Account
 - Run `npx expo login -u YOUR-USERNAME -p YOUR-PASSWORD`
+- If login doesn't work, try using your email instead of your username.
 
 ![image](https://user-images.githubusercontent.com/30312964/193937858-7c979194-ea5e-4df4-8906-b50374b58286.png)
 
