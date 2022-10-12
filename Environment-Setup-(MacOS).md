@@ -36,7 +36,7 @@ git clone https://github.com/cppsea/icebreak
 ## Setting up the Server
 
 ### 1) Get `.env` Secrets
-- The `.env` is found in our private discord channel.
+- The `.env` is found in our private discord channel #secrets.
 - Please don't share the `.env` with anyone, even if you know they are part of the team. Ask them to reach out to the Tech Lead directly.
 - Run `code .`, this will open Visual Studio Code directly where icebreak's root directory is.
 - In Visual Studio Code, navigate into `packages/server`, and paste the `.env` there.
