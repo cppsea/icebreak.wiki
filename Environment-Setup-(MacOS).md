@@ -5,6 +5,9 @@
 - There are alternatives such as Sublime, Vim, Emacs, Nano, Atom, Notepad++, etc.
 - Choosing a text editor doesn't matter since the server and the client will be run through the terminal.
 
+## Set Up Your Editor to use [Prettier](https://prettier.io/docs/en/editors.html)
+We use Prettier to automatically format our code to maintain readability and consistency.
+
 ## Install [Brew.sh](brew.sh)
 - Open the Terminal
 - Run `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
