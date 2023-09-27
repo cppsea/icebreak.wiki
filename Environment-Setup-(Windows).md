@@ -24,7 +24,7 @@ We use [Prettier](https://prettier.io/docs/en/editors.html) to automatically for
 - When you reached `Choosing the default editor used by Git`, you want to select your editor of choice.  
 <img src="https://user-images.githubusercontent.com/30312964/192446996-8d1b3222-195c-411d-bea7-2c527c06727e.png" alt="git wizard">
 
-### 4) Set `Main` as default branch
+### 4) Set `main` as default branch
 - There will also be a section called `Adjusting the name of the initial branch in new repositories`.  
 - Choose `Override the default branch name for new repositories`.  
 - After all those steps, you should be able to keep on pressing `Next` until your finish with your installation.
@@ -189,19 +189,8 @@ After all those steps, congrats, you are officially finished up your environment
 Should look like something like:
 ![image](https://user-images.githubusercontent.com/30312964/193938117-4743e003-1fde-4ee0-8d38-fa42bbda53b3.png)
 
-## Run the app
+## Run the Development Server to test the app
 
-### 1) Run the server
-- Open `Git Bash`
-- Run `yarn server:start`
-
-### 2) Run Ngrok
-- Open Ngrok
-- Run `ngrok http 5050`
-- Copy the Port Forward URL
-![image](https://user-images.githubusercontent.com/30312964/193938607-f23433d9-839e-43ca-862a-f88b6934e79a.png)
-- Open the Icebreak Project; go to `packages/app/utils/constants.js` and paste the generated URL into `URL`.
-![image](https://user-images.githubusercontent.com/30312964/193938956-3869caba-500b-4d24-b970-f846b715ddef.png)
 
 ### 3) Allow Execution Policy
 - Open `Windows PowerShell` as Administrator 
