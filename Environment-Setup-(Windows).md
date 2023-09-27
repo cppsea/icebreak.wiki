@@ -6,8 +6,8 @@ I tried my best to go step by step, so if there is any confusion in any of the s
 - There are alternatives such as Sublime, Vim, Emacs, Nano, Atom, Notepad++, etc.
 - Choosing a text editor doesn't matter since the server and the client will be run through the terminal.
 
-## Set Up Your Editor to use [Prettier](https://prettier.io/docs/en/editors.html)
-We use Prettier to automatically format our code to maintain readability and consistency.
+## Set Up Your Editor to use Prettier
+We use [Prettier](https://prettier.io/docs/en/editors.html) to automatically format our code to maintain readability and consistency.
 
 ## Install [Git](https://git-scm.com/download/win)
 
