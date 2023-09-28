@@ -1,5 +1,7 @@
 # Git Installation
 
+Install [Git for Windows](https://git-scm.com/download/win).
+
 ## 1) Git's Setup Wizard
 - You can keep on pressing next until you reach `Choosing the default editor used by Git`:  
 
