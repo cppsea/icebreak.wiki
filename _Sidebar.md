@@ -6,7 +6,7 @@
   * [Windows-specific](https://github.com/cppsea/icebreak/wiki/Windows%E2%80%90specific)
   * [Node.js](https://github.com/cppsea/icebreak/wiki/Node.js)
   * [Monorepo](https://github.com/cppsea/icebreak/wiki/Monorepo-Setup)
-  * [Server]()
+  * [Server](https://github.com/cppsea/icebreak/wiki/Server-Setup)
   * [Ngrok]()
   * [Expo]()
   * [Running Development Server]()
