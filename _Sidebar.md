@@ -7,5 +7,5 @@
   * [Node.js](https://github.com/cppsea/icebreak/wiki/Node.js)
   * [Monorepo](https://github.com/cppsea/icebreak/wiki/Monorepo-Setup)
   * [Server](https://github.com/cppsea/icebreak/wiki/Server-Setup)
-  * [Expo]()
+  * [Expo](https://github.com/cppsea/icebreak/wiki/Expo)
   * [Running Development Server]()
