@@ -1,7 +1,7 @@
 * Environment Setup
   * [Text Editor](https://github.com/cppsea/icebreak/wiki/Text-Editor)
     * [Prettier](https://prettier.io/docs/en/editors.html)
-    * [ESLint]()
+    * [ESLint](https://eslint.org/docs/latest/use/integrations)
   * [Git]()
   * [Node.js]()
   * [Monorepo]()
