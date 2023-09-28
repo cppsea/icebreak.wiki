@@ -20,7 +20,6 @@
 [Ngrok](https://ngrok.com) will allow us to port forward a local network onto a temporary public URL. This is required since Expo can't access our local network.
 
 ## 1) Create an Ngrok account
-- https://dashboard.ngrok.com/login
 - Login and find your auth token code which you'll use later in the terminal.
 ![image](https://github.com/cppsea/icebreak/assets/36950420/9f9b31d0-ef8e-4fc6-901a-5f5798c817b4)
 
