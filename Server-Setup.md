@@ -25,13 +25,13 @@
 
 ## 2) Install Ngrok
 - For MacOS users, run `brew install ngrok` in Terminal.
-- For Windows users, install ngrok [here](https://ngrok.com/download). I highly recommend you add 
+- For Windows users, install ngrok [here](https://ngrok.com/download). The Windows download gives you a folder containing the ngrok executable. I highly recommend you add ngrok to your Windows PATH system environment variable so you can run ngrok from anywhere in terminal.
 
 ## 3) Connect your account
 - Open Terminal
-- The command should look something like this:
+- Connect your ngrok account with your ngrok in terminal with the auth token you found earlier:
 ```
-ngrok config add-authtoken <this-is-not-a-real-code>
+ngrok config add-authtoken <auth-token>
 ```
 
 ## 4) Fire it up
