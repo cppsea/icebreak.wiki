@@ -1,0 +1,11 @@
+* Environment Setup
+  * [Text Editor]()
+    * [Prettier]()
+    * [ESLint]()
+  * [Git]()
+  * [Node.js]()
+  * [Monorepo]()
+  * [Server]()
+  * [Ngrok]()
+  * [Expo]()
+  * [Running Development Server]()
