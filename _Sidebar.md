@@ -1,5 +1,5 @@
 * Environment Setup
-  * [Text Editor]()
+  * [Text Editor](https://github.com/cppsea/icebreak/wiki/Text-Editor)
     * [Prettier]()
     * [ESLint]()
   * [Git]()
