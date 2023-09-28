@@ -1,5 +1,2 @@
-Welcome to the icebreak wiki!
-
-## Environment Setup
-[Windows](https://github.com/cppsea/icebreak/wiki/Environment-Setup-(Windows))  
-[MacOS](https://github.com/cppsea/icebreak/wiki/Environment-Setup-(MacOS))
+# Getting Started
+The full coding environment setup is listed in the sidebar on the right. I tried my best to go step by step, so if there is any confusion in any of the steps, feel free to reach out. The environment setup should take around an hour; assuming you don't run into any errors or issues. If you run into any errors and don't know how to resolve don't be hesitant to reach out to the Project Lead or ask your team for help.
