@@ -5,7 +5,7 @@
   * [MacOS-specific](https://github.com/cppsea/icebreak/wiki/MacOS%E2%80%90specific)
   * [Windows-specific](https://github.com/cppsea/icebreak/wiki/Windows%E2%80%90specific)
   * [Node.js](https://github.com/cppsea/icebreak/wiki/Node.js)
-  * [Monorepo]()
+  * [Monorepo](https://github.com/cppsea/icebreak/wiki/Monorepo-Setup)
   * [Server]()
   * [Ngrok]()
   * [Expo]()
