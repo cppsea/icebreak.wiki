@@ -1,5 +1,3 @@
-If you're on MacOS, you can ignore this section, [Git](https://git-scm.com/download/win) should come preinstalled on MacOS. You can test this by running `which git` on the command line.
-
 # Git Installation
 
 ## 1) Git's Setup Wizard
