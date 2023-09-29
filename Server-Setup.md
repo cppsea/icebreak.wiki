@@ -1,8 +1,9 @@
 # 1) Get `.env` Secrets
-- The `.env` file is where we store our environment variables needed for the Icebreak app to run (ie. API keys, etc.).
+- We have 2 `.env` files where we store our environment variables needed for the Icebreak app to run (ie. API keys, etc.).
 - Ask the Project Lead or your Team Lead for the `.env` secrets.
 - **DO NOT** share the `.env` with anyone, even if you know they are part of the team. Ask them to reach out to the Project Lead or their Team Lead directly.
-- Put the `.env` file in `icebreak/packages/server`.
+- Put the frontend `.env` file in `icebreak/packages/app`.
+- Put the backend `.env` file in `icebreak/packages/server`.
 
 # 2) Run the server
 - At icebreak's root directory, run `yarn server:start`
