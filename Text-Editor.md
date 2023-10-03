@@ -5,4 +5,4 @@ We will primarily use [Visual Studio Code](https://code.visualstudio.com/) as ou
 Set up your editor of choice to use [Prettier](https://prettier.io/docs/en/editors.html).
 We use Prettier to automatically format our code to maintain readability and consistency.
 
-Set up your editor of choice with [ESLint](https://eslint.org/docs/latest/use/integrations) integration.
+Set up your editor of choice with [ESLint](https://eslint.org/docs/latest/use/integrations) integration. ESLint helps catch common coding logical errors that our editor can't catch. It also helps enforce best practices for writing our software.
