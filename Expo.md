@@ -9,10 +9,6 @@ We'll be using Expo to build and run our React Native mobile app.
 - Inside the root directory of where you cloned Icebreak, run `yarn expo login` to connect your Expo CLI to your account.
 - If login doesn't work, try using your email instead of your username.
 
-# 3) Download Expo on your phone
-- Go to your phone's app store.
-- Search up Expo (It's named Expo Go on the Apple App Store).
-- Login
-
-Should look like something like:
-![image](https://user-images.githubusercontent.com/30312964/193938117-4743e003-1fde-4ee0-8d38-fa42bbda53b3.png)
+# 3) Download the Icebreak development build on your phone.
+- Go to the [Icebreak Builds](https://expo.dev/accounts/icebreak/projects/icebreak/builds) page and download the latest app build for your platform.
+  - The download links for the builds expire after a month, so let the project lead know if the download link expires.
