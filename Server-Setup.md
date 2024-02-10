@@ -1,6 +1,6 @@
 # 1) Get `.env` Secrets
 - We have 2 `.env` files where we store our environment variables needed for the Icebreak app to run (ie. API keys, etc.).
-- Ask the Project Lead or your Team Lead for the `.env` secrets.
+- Find the `.env` secrets in the `#secrets` channel in the Discord.
 - **DO NOT** share the `.env` with anyone, even if you know they are part of the team. Ask them to reach out to the Project Lead or their Team Lead directly.
 - Put the frontend `.env` file in `icebreak/packages/app`.
 - Put the backend `.env` file in `icebreak/packages/server`.
