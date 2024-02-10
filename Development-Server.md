@@ -9,4 +9,4 @@ Now, we want to run the development server to test the app.
 
 In Icebreak's root directory, run `yarn dev`.
 
-After letting the script run for a few seconds, you should get 3 new terminal tabs on Mac and 3 new terminal windows on Windows. Now, the development server is fully running and you can scan the QR code with the Expo app to run Icebreak on your phone.
+After letting the script run for a few seconds, you should get 3 new terminal tabs on Mac and 3 new terminal windows on Windows. Now, the development server is fully running and you can scan the QR code to run Icebreak on your phone.
