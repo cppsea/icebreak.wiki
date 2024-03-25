@@ -2,7 +2,7 @@ Instead of installing Node.js normally, we'll be using nvm (Node version manager
 
 # macOS Installation
 
-- You can install nvm a macOS package manager called [Homebrew](https://brew.sh/) with `brew install nvm`.
+- You can install nvm through Homebrew with `brew install nvm`.
 - Then, install Node.js v20.11.1 with `nvm install 20.11.1`.
 - Activate the newly installed Node.js version with `nvm use 20.11.1`.
 
