@@ -3,14 +3,14 @@ Instead of installing Node.js normally, we'll be using nvm (Node version manager
 # MacOS Installation
 
 - You can install nvm with `brew install nvm`.
-- Then, install Node.js v16.20.2 with `nvm install 16.20.2`.
-- Activate the newly installed Node.js version with `nvm use 16.20.2`.
+- Then, install Node.js v20.11.1 with `nvm install 20.11.1`.
+- Activate the newly installed Node.js version with `nvm use 20.11.1`.
 
 # Windows Installation
 
 - You can install nvm [here](https://github.com/coreybutler/nvm-windows/releases).
-- Then, install Node.js v16.20.2 with `nvm install 16.20.2`.
-- Activate the newly installed Node.js version with `nvm use 16.20.2`.
+- Then, install Node.js v20.11.1 with `nvm install 20.11.1`.
+- Activate the newly installed Node.js version with `nvm use 20.11.1`.
 
 
 ***
