@@ -10,7 +10,8 @@ git clone https://github.com/cppsea/icebreak
 # 2) Install Yarn
 - Since our repo uses Yarn Workspaces, we must use yarn as our package manager.
 - **IMPORTANT**. Don't use npm for this project or it will cause problems with our dependencies. We use Yarn for this project, not npm.
-- Run `npm install --global yarn` in the Terminal. We only use npm to install yarn. Generally, We use Yarn for everything else in this project.
+- Enable corepack with `corepack enable`.
+- Install Yarn with `corepack install` while in Icebreak's root directory.
 
 # 3) Install Package Dependencies
 - Run `yarn` while inside the Icebreak repo folder, this will install all required dependencies needed for both client and backend node_modules.
