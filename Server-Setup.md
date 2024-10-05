@@ -3,7 +3,7 @@
 - Find the `.env` secrets in the `#secrets` channel in the Discord.
 - **DO NOT** share the `.env` with anyone, even if you know they are part of the team. Ask them to reach out to the Project Lead or their Team Lead directly.
 - Put the frontend `.env` file in `icebreak/packages/app`.
-- Put the backend `.env` file in `icebreak/packages/server`.
+- Put the backend `env.development` and `env.production` files in `icebreak/packages/server`.
 
 # 2) Run the server
 - At icebreak's root directory, run `yarn server:start`
